@@ -3,12 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   lstcount.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hrezvani <hrezvani@learner.42.tech>        +#+  +:+       +#+        */
+/*   By: malaura <malaura@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/05/12 01:08:55 by hrezvani          #+#    #+#             */
-/*   Updated: 2026/05/18 20:24:45 by hrezvani         ###   ########.fr       */
+/*   Created: 2026/12/19 05:36:10 by malaura           #+#    #+#             */
+/*   Updated: 2026/12/19 05:36:11 by malaura          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+
 
 int	lst_count(t_list *head)
 {

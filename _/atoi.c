@@ -1,21 +1,35 @@
-int	atoi(const char *s)
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   atoi.c                                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: malaura <malaura@student.42.fr>            +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/19 05:32:42 by malaura           #+#    #+#             */
+/*   Updated: 2026/12/19 05:34:11 by malaura          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+
+
+int	atoi(const char *str)
 {
 	int i;
 	int sign;
-	int r;
+	int res;
 
 	i = 0;
 	sign = 1;
-	r = 0;
-	while ((s[i] > 8 && s[i] < 14) || s[i] == ' ')
+	res = 0;
+	while ((str[i] > 8 && str[i] < 14) || str[i] == ' ')
 		i++;
-	if (s[i] == '-' || s[i] == '+')
+	if (str[i] == '-' || str[i] == '+')
 	{
-		if (s[i] == '-')
+		if (str[i] == '-')
 			sign = -1;
 		i++;
 	}
-	while (s[i] >= '0' && s[i] <= '9')
-		r = r * 10 + (s[i++] - '0');
-	return (r * sign);
+	while (str[i] >= '0' && str[i] <= '9')
+		res = res * 10 + (str[i++] - '0');
+	return (res * sign);
 }

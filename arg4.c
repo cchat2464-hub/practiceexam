@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   arg4.c                                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: malaura <malaura@learner.42.tech>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/19 04:57:41 by malaura           #+#    #+#             */
+/*   Updated: 2026/12/19 05:17:37 by malaura          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 /*
 aff_last_param inverso (Nivel 1)
 Enunciado:
@@ -13,3 +25,26 @@ nemaxe
 $> ./a.out
 $
 */
+
+#include <unistd.h>
+
+int main(int argc, char **argv)
+{
+	int i = 0;
+	int j = 0;
+	if(argc > 1)
+	{
+		while (argv[argc - 1][i] != '\0')
+		{
+			i++;
+		}
+		while (i >= 0 )
+		{
+			write (1, &argv[argc - 1][i], 1);
+			i--;
+		}
+}
+write (1, "\n", 1);
+return (0);
+}
+
